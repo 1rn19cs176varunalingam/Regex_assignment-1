@@ -23,6 +23,7 @@ public class RegexEngine {
         System.out.println("ready");
 
         String line;
+        String regex1;
         while ((line = br.readLine()) != null) {
 
             System.out.println(false);
